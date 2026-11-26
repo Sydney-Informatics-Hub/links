@@ -173,7 +173,7 @@ const REDIRECTS = {
     description: 'Labelstudio deployment (needs VPN to access)',
   },
   'ldaca': {
-    url: 'https://milysun.github.io/wordflow-workshop/melbourne/',
+    url: 'https://milysun.github.io/wordflow-workshop/',
     description: 'Wordflow Workshops Landing Page',
   },
   'leave': {

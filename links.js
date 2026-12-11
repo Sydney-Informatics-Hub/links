@@ -293,7 +293,7 @@ const REDIRECTS = {
     description: 'SIH Training Dashboard',
   },
   'triage': {
-    url: 'https://pages.github.sydney.edu.au/informatics/JIRA_Triage/',
+    url: 'https://sydney-uni-research-jira-triage.pages.sydney-uni.ghe.com/',
     description: 'SIH JIRA Triage Report',
   },
   'upcoming': {

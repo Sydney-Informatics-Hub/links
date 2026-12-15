@@ -14,6 +14,8 @@ Navigate directly to a shortlink to be redirected e.g.:
 - [sih.tools/jira](https://sih.tools/jira) — SIH JIRA board
 - [sih.tools/sharepoint](https://sih.tools/sharepoint) — SIH Sharepoint documents
 
+Query parameters and `#fragments` pass through to the destination: `sih.tools/shortcut?ref=email` → `https://example.com/?ref=email`. If the destination already has a parameter of the same name, the one on the shortlink wins. If the shortlink doesn't exist you're sent to the directory search instead, and any parameters are dropped.
+
 ## Searching the directory
 
 Visit [sih.tools](https://sih.tools) to browse all links. Search supports fuzzy matching and separator-insensitive queries (e.g. "gpu doc", "gpu-doc", and "gpudoc" all find `gpu/docs`). Search is powered by [MiniSearch](https://github.com/lucaong/minisearch) by Luca Ongaro (MIT licence), self-hosted in `minisearch.js`.
